@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "nopush_n_2_",
+  "version": "${version}",
+  "name": "no-push n_2_",
+  "description": "Blokuje wypychanie z bloków. GUI włącz/wyłącz: wpisz ]start nopush na czacie.",
+  "authors": [
+    "n_2_"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    {
+      "config": "nopush_n_2_.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "entrypoints": {
+    "client": [
+      "nopush.n2.NoPushClient"
+    ]
+  }
+}
